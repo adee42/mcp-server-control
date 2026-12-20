@@ -3,7 +3,7 @@
   "manifest_version": "0.3",
   "name": "server-control",
   "display_name": "Server Control",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Operate your Linux servers through per-key-restricted sc-server agents: commands, background jobs, files, systemd services and cron jobs.",
   "long_description": "Server Control connects Claude to `sc-server` agents running on your Linux hosts. Each server enforces the policy of the API key used: scopes, command allowlists (run without a shell), path and service allowlists, IP allowlists, expiry and rate limits. Every operation is written to an audit log on the server.\n\nEnter up to five servers in the extension settings: a name, the address (host or host:port), the API key from `sudo sc-server key add` (stored as a secret) and the certificate fingerprint from `sudo sc-server fingerprint`. Leave unused slots empty. For more servers, choose a `servers.yaml` as Servers file; its entries are added to the slots.",
   "author": {
